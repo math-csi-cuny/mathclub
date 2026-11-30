@@ -350,6 +350,13 @@
     "text": "Classical Riemann-Roch (cont.)\nA sum of two rational functions which is ok for \\(D\\) is also ok for \\(D\\). Likewise any constant multiple is ok for \\(D\\).\n\nI.e. it is a vector space\n\n\nLet \\(\\ell(D)\\) be the dimension of this space.\n\n\nTheorem 2 (Riemann-Roch) \\[\\ell(D) \\ge \\deg(D) + 1 - g\\]"
   },
   {
+    "objectID": "2025-Fall/ferrando-talk.html",
+    "href": "2025-Fall/ferrando-talk.html",
+    "title": "Mathematical Principles of Generative Diffusion Models",
+    "section": "",
+    "text": "What are the mathematical principles behind generative AI? Come join us to find out! Speaker: Prof. Robert Ferrando\nRoom 1S-219"
+  },
+  {
     "objectID": "2025-Fall/fall-games-2025.html",
     "href": "2025-Fall/fall-games-2025.html",
     "title": "Fall Games!",
@@ -357,11 +364,11 @@
     "text": "Come join us at the Math tutoring lab to play math board games and eat pizza! Mingle with other math majors and have fun!\nRoom 1S-214"
   },
   {
-    "objectID": "2025-Fall/ferrando-talk.html",
-    "href": "2025-Fall/ferrando-talk.html",
-    "title": "Mathematical Principles of Generative Diffusion Models",
+    "objectID": "upcoming/math-exposition-2026.html",
+    "href": "upcoming/math-exposition-2026.html",
+    "title": "Mathematical Expositions",
     "section": "",
-    "text": "What are the mathematical principles behind generative AI? Come join us to find out! Speaker: Prof. Robert Ferrando\nRoom 1S-219"
+    "text": "Join us for Mathematical Expositions on Thursday, December 3, 2026, from 3:30 to 4:30 p.m. in 1S-213.\nThe program includes “Strategic Complexity in the Game of Catch-Up I” by Dominic Sansalone and “Strategic Complexity in the Game of Catch-Up II” by Ryan Spelman.\nProf. Tobias Schaefer (Department of Mathematics, CSI, and PhD Program in Physics, GC) will present “Taming the Stochastic Ocean: AI, Navier-Stokes, & the Search for Meaning in Turbulence.” Recent AI breakthroughs in Navier-Stokes herald a new era of craftsmanship, providing blueprints for vessels that set us off to new mathematical shores. While algorithms act as modern looms automating complex proofs, this talk charts the chaos of stochastic fluid dynamics. We explore why black-box models fail in real turbulence by simply memorizing data, and how interpretable, probabilistic AI offers a rigorous alternative. As machines automate the mechanics of calculation, the mathematician’s role elevates to the architect of meaning.\nJoin the Math Club this afternoon for math discussions, food, and opportunities to learn new things from faculty and peers!"
   },
   {
     "objectID": "2026-Spring/pi-day-2026.html",
