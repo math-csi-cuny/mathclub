@@ -1,0 +1,14 @@
+---
+title: Mathematical Expositions
+date: 2026-12-03
+image: ../assets/math-exposition-2026.jpg
+timeroom: 3:30--4:30 in 1S-213
+---
+
+Join us for Mathematical Expositions on Thursday, December 3, 2026, from 3:30 to 4:30 p.m. in 1S-213.
+
+The program includes "Strategic Complexity in the Game of Catch-Up I" by Dominic Sansalone and “Strategic Complexity in the Game of Catch-Up II” by Ryan Spelman.
+
+Prof. Tobias Schaefer (Department of Mathematics, CSI, and PhD Program in Physics, GC) will present “Taming the Stochastic Ocean: AI, Navier-Stokes, & the Search for Meaning in Turbulence.” Recent AI breakthroughs in Navier-Stokes herald a new era of craftsmanship, providing blueprints for vessels that set us off to new mathematical shores. While algorithms act as modern looms automating complex proofs, this talk charts the chaos of stochastic fluid dynamics. We explore why black-box models fail in real turbulence by simply memorizing data, and how interpretable, probabilistic AI offers a rigorous alternative. As machines automate the mechanics of calculation, the mathematician’s role elevates to the architect of meaning.
+
+Join the Math Club this afternoon for math discussions, food, and opportunities to learn new things from faculty and peers!
